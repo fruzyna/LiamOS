@@ -31,6 +31,7 @@ FEDORA_PACKAGES=(
     lm_sensors
     lsb_release
     mtr
+    nmap
     opencv-core
     opencv-devel
     podman-compose
